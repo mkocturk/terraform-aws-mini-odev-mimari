@@ -1,0 +1,35 @@
+# Terraform local working directory (providers, modules)
+.terraform/
+
+# State files — contain resource IDs, account details, sometimes secrets
+*.tfstate
+*.tfstate.*
+
+# Saved plan files
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Personal variable values (e.g. your home IP) — use terraform.tfvars.example
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# SSH keys — never commit
+*.pem
+*.key
+odev_key*
+
+# Personal notes / editor / OS
+not.txt
+.vscode/
+.idea/
+.DS_Store

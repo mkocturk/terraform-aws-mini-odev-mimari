@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# Bu dosyayı terraform.tfvars olarak kopyalayıp kendi değerlerinle doldur.
+#
+#   cp terraform.tfvars.example terraform.tfvars
+#   curl -s https://checkip.amazonaws.com   # -> your public IP
+
+admin_cidr = "203.0.113.10/32" # Only this IP can SSH (port 22) / Sadece bu IP SSH yapabilir
+
+# Optional / İsteğe bağlı (default: ~/.ssh/odev_key.pub)
+# ssh_public_key_path = "~/.ssh/id_ed25519.pub"
