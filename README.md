@@ -200,9 +200,3 @@ terraform destroy
 - `user_data` ile sunucunun ilk açılışta otomatik yapılandırılması
 - Hassas bilgilerin (IP, state, SSH anahtarı) repoya girmemesi için `.gitignore` ve `tfvars` kullanımı
 - `init → fmt → validate → plan → apply → destroy` iş akışı
-
----
-
-## 🔗 Related
-
-- Website content deployed by `user_data`: **[mkocturk/course_workshop_1](https://github.com/mkocturk/course_workshop_1)**
